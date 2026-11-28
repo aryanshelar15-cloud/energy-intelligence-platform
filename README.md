@@ -1,183 +1,102 @@
-<<<<<<< HEAD
+# Energy Intelligence Platform
 
+An end-to-end Data Analytics and Machine Learning project that analyzes household electricity consumption, forecasts energy usage, and detects unusual consumption patterns through an interactive dashboard.
 
-\# Energy Intelligence Platform
+## Project Features
 
+- Electricity consumption analysis
+- Interactive Streamlit dashboard
+- Daily and hourly energy consumption charts
+- Electricity bill estimation
+- Energy forecasting using Random Forest
+- Anomaly detection using Isolation Forest
+- SQLite database integration
+- Date-based filtering
+- Downloadable filtered energy data
 
+## Dashboard
 
-An end-to-end Data Analytics and Machine Learning project that analyzes household electricity consumption, forecasts energy usage, and detects unusual consumption patterns.
+The dashboard provides an overview of electricity consumption, energy forecasting, and anomaly detection.
 
+## Technologies Used
 
+- Python
+- Pandas
+- NumPy
+- Plotly
+- Scikit-learn
+- Streamlit
+- SQLite
+- Joblib
 
-\## Project Features
-
-
-
-\- Electricity consumption analysis
-
-\- Interactive Streamlit dashboard
-
-\- Daily and hourly energy charts
-
-\- Electricity bill estimation
-
-\- Energy forecasting using Random Forest
-
-\- Anomaly detection using Isolation Forest
-
-\- SQLite database integration
-
-\- Downloadable filtered data
-
-
-
-\## Technologies Used
-
-
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Plotly
-
-\- Scikit-learn
-
-\- Streamlit
-
-\- SQLite
-
-\- Joblib
-
-
-
-\## Dataset
-
-
+## Dataset
 
 Individual Household Electric Power Consumption dataset from the UCI Machine Learning Repository.
 
+Dataset: https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption
 
+## Project Structure
 
-Dataset link:
-
-https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption
-
-
-
-\## Project Structure
-
-
-
+```text
 energy-intelligence/
+├── dashboard/
+│   └── app.py
+├── src/
+│   ├── check_data.py
+│   ├── clean_data.py
+│   ├── eda.py
+│   └── ml_model.py
+├── data/        # Dataset and processed data (not uploaded)
+├── models/      # Trained models (not uploaded)
+├── reports/     # Generated reports (not uploaded)
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
 
-\- data/
-
-\- src/
-
-\- models/
-
-\- dashboard/
-
-\- reports/
-
-\- README.md
-
-\- requirements.txt
-
-
-
-\## How to Run
-
-
+## How to Run
 
 Install the required libraries:
 
-
-
 ```bash
-
 python -m pip install -r requirements.txt
-
 ```
-
-
 
 Run data cleaning:
 
-
-
 ```bash
-
-python src/clean\_data.py
-
+python src/clean_data.py
 ```
-
-
 
 Run exploratory data analysis:
 
-
-
 ```bash
-
 python src/eda.py
-
 ```
-
-
 
 Train the machine learning models:
 
-
-
 ```bash
-
-python src/ml\_model.py
-
+python src/ml_model.py
 ```
-
-
 
 Launch the dashboard:
 
-
-
 ```bash
-
 python -m streamlit run dashboard/app.py
-
 ```
 
+## Machine Learning
 
+### Energy Forecasting
 
-\## Machine Learning
+A Random Forest Regressor is used to predict hourly energy consumption.
 
+### Anomaly Detection
 
+Isolation Forest is used to identify unusual hourly electricity consumption patterns.
 
-\### Energy Forecasting
+## Author
 
-Random Forest Regressor is used to predict hourly energy consumption.
-
-
-
-\### Anomaly Detection
-
-Isolation Forest is used to identify unusual hourly energy consumption.
-
-
-
-\## Author
-
-
-
-EXTC Engineering Student
-
-
-
-=======
-# energy-intelligence-platform
-End-to-end energy analytics platform with electricity forecasting and anomaly detection using Python and Machine Learning.
->>>>>>> 7e727040fe11fe601514c2bd05e87e3ad370978d
+Aryan Shelar  
+Electronics and Telecommunication Engineering (EXTC)
