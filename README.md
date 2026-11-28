@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 \# Energy Intelligence Platform
@@ -176,3 +177,7 @@ EXTC Engineering Student
 
 
 
+=======
+# energy-intelligence-platform
+End-to-end energy analytics platform with electricity forecasting and anomaly detection using Python and Machine Learning.
+>>>>>>> 7e727040fe11fe601514c2bd05e87e3ad370978d
