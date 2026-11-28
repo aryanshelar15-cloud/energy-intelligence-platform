@@ -1,0 +1,20 @@
+# Python environment
+venv/
+**/venv/
+__pycache__/
+*.pyc
+
+# Dataset and generated data
+data/*.txt
+data/*.csv
+data/*.db
+
+# Generated reports
+reports/*.csv
+reports/*.html
+
+# Trained models
+models/*.pkl
+
+# Nested duplicate project folder
+energy-intelligence/
